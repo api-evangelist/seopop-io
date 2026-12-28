@@ -64,5 +64,125 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SEOPop: SEO Audit, Keyword Research & Rank Tracker is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://seopop.io/
+SEOPop provides an AI‑powered SEO toolkit that includes site audits, keyword research, rank tracking, Geo‑Grid maps, backlink analysis, and business profile checks. The platform integrates directly into Claude and ChatGPT, offering developers API access to the same tools available in the web panel. Plans start at $39 per month, targeting marketers, agencies, and enterprises seeking automated SEO insights.
+
+**Areas:** SEO · AI Tools · Keyword Research · Rank Tracking · Local SEO
+
+## SEOPop: SEO Audit, Keyword Research & Rank Tracker on APIs.io
+
+Everything profiled for SEOPop: SEO Audit, Keyword Research & Rank Tracker is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/seopop-io/](https://apis.io/providers/seopop-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [SEOPop API](https://apis.io/apis/seopop-io/seopop-api/) — The SEOPop API provides endpoints for audits, SEO tools, Geo-Grid and Business Profile data.
+- [SEOPop: SEO Audit, Keyword Research & Rank Tracker API](https://apis.io/apis/seopop-io/seopop-io-api/) — SEOPop: SEO Audit, Keyword Research & Rank Tracker API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-28); not…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiAuthMeResponse](https://apis.io/schemas/seopop-io/seopop-io-get-api-auth-me-response/)
+- [GetApiMeScansResponse](https://apis.io/schemas/seopop-io/seopop-io-get-api-me-scans-response/)
+- [GetApiToolsResponse](https://apis.io/schemas/seopop-io/seopop-io-get-api-tools-response/)
+- [PostApiGridRunsRequest](https://apis.io/schemas/seopop-io/seopop-io-post-api-grid-runs-request/)
+- [PostApiGridRunsResponse](https://apis.io/schemas/seopop-io/seopop-io-post-api-grid-runs-response/)
+- [PostApiScansResponse](https://apis.io/schemas/seopop-io/seopop-io-post-api-scans-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Seopop Io Context](https://apis.io/jsonld/seopop-io/seopop-io-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SEOPop: SEO Audit, Keyword Research & Rank Tracker API Rules](https://apis.io/rules/seopop-io/seopop-io-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SEOPop: SEO Audit, Keyword Research & Rank Tracker Domain Security](https://apis.io/security/seopop-io/seopop-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SEOPop: SEO Audit, Keyword Research & Rank Tracker Plans Pricing](https://apis.io/plans/seopop-io/seopop-io-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://seopop.io/)
+- [Documentation](https://seopop.io/docs/api/)
+- [Pricing](https://seopop.io/pricing/)
+- [Security](https://seopop.io/security/)
+- [Terms of service](https://seopop.io/terms/)
+- [Privacy policy](https://seopop.io/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 47.1** — developing · rubric 0.30.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 62.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/seopop-io/](https://apis.io/providers/seopop-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SEOPop: SEO Audit, Keyword Research & Rank Tracker: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/seopop-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
